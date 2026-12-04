@@ -1,0 +1,13 @@
+{
+  "name": "knip-bun-script-collision",
+  "private": true,
+  "scripts": {
+    "build": "next build",
+    "build:cron": "bun build ./scripts/cron.ts",
+    "lint": "knip-bun"
+  },
+  "devDependencies": {
+    "knip": "6.51.1",
+    "next": "^16.5.0"
+  }
+}
